@@ -1,11 +1,11 @@
 {
   "slot": "evening",
-  "post": "This news can affect Indian investors:\n\nGlobal uncertainty keeps oil, gold and currencies in focus\n\nWhy it matters:\nOil risk can hit inflation, rupee and margins fast.\n\nWatch the second-order impact, not just the headline.",
-  "source": "",
+  "post": "This news can affect Indian investors:\n\nEurope’s New Russia Sanctions Reveal a Deeper Security Fear\n\nWhy it matters:\nOil risk can hit inflation, rupee and margins fast.\n\nIndia lens: crude decides inflation mood.",
+  "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFdjUU42cF9kdWlRa3ZEaTJnNkpQOEZheThSQm9DVW5oVTROUG5jUl9VQnB4N3hhd21SUm9SaG84V1EtTTZ1R2pZYzhoTlMxNTR1YVB6NzdCbmlmWG1fWWpQVDdCMFRRVDlXYVFCRVVnNk5NMF82cGozWWptRDVLNUVqVHk5ZEdKMkx5cDdBaUVjNGtyVEpzcVRDYmVVcWIwYk9NRGxB?oc=5",
   "image": {
-    "title": "GLOBAL OIL SHOCK",
-    "topic": "Global uncertainty keeps oil, gold and currencies in focus",
-    "subtext": "War Risk -> Oil Up -> Inflation Up -> Markets Volatile",
+    "title": "WAR RISK RISES",
+    "topic": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+    "subtext": "Conflict -> Commodities Move -> INR Reacts -> Stocks Volatile",
     "bullets": [
       "WAR RISK",
       "OIL UP",
@@ -23,9 +23,9 @@
     "#Nifty"
   ],
   "thread": [
-    "This news can affect Indian investors:\n\nGlobal uncertainty keeps oil, gold and currencies in focus\n\nWhy it matters:\nOil risk can hit inflation, rupee and margins fast.\n\nWatch the second-order impact, not just the headline.\n\n#Geopolitics #IndianMarkets #StockMarket #OilPrices"
+    "This news can affect Indian investors:\n\nEurope’s New Russia Sanctions Reveal a Deeper Security Fear\n\nWhy it matters:\nOil risk can hit inflation, rupee and margins fast.\n\nIndia lens: crude decides inflation mood.\n\n#Geopolitics #IndianMarkets #StockMarket #OilPrices"
   ],
-  "imagePath": "/home/runner/work/BufferFinanceBot_X_Codex/BufferFinanceBot_X_Codex/public/generated/2026-12-31/evening-52827305718.png",
+  "imagePath": "/home/runner/work/BufferFinanceBot_X_Codex/BufferFinanceBot_X_Codex/public/generated/2026-12-31/evening-52956282971.png",
   "viralReplies": [
     "This is not just geopolitics.\nIt is oil, INR, margins and market mood in one headline.",
     "Most people ask, 'Is this good or bad?'\nInvestors should ask, 'Who benefits if this lasts?'",
